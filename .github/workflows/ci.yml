@@ -26,4 +26,4 @@ jobs:
       - name: Build (GitHub Pages base)
         run: npm run build
         env:
-          VITE_BASE: /Contractor_Dashboard.io/
+          VITE_BASE: /${{ github.event.repository.name }}/
